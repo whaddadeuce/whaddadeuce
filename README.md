@@ -1,4 +1,4 @@
-# Siu Fun (Ben) Ngai
+# Siu Fung (Ben) Ngai
 
 ### Flagship paper
 
