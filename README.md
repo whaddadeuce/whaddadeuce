@@ -1,8 +1,9 @@
 # Siu Fung (Ben) Ngai
 
-### Flagship paper
+### Flagship Paper
+**Mathematical Foundations of Economic Bubbles**  
+[![DOI](https://zenodo.org)](https://doi.org)
 
-<a href="https://doi.org/10.5281/zenodo.25035394"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25035394.svg" alt="DOI"></a>
+[More papers on Zenodo →](https://zenodo.org)
 
-
-**email**: Siufungngai@gmail.com
+**Email:** siufungngai@gmail.com
